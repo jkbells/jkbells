@@ -6,7 +6,7 @@
 
 - 🔍 I’m currently working on **test automation and quality assurance for web and mobile applications**
 
-- 🌱 I’m currently learning **Playwright, API automation and CI/CD pipelines**
+- 🌱 I’m currently Working on **Playwright, API automation and CI/CD pipelines**
 
 - 👯 I’m looking to collaborate on **open-source test automation frameworks (Python / JavaScript)**
 
